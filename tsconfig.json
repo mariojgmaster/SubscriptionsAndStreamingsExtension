@@ -1,0 +1,23 @@
+{
+	"compilerOptions": {
+		"target": "ES2021",
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"jsx": "react-jsx",
+		"strict": true,
+		"skipLibCheck": true,
+		// ↓ habilita tipos do Chrome
+		"types": [
+			"chrome"
+		],
+		// ↓ service worker precisa de tipos de worker
+		"lib": [
+			"ES2021",
+			"DOM",
+			"WebWorker"
+		]
+	},
+	"include": [
+		"src"
+	]
+}

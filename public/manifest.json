@@ -1,0 +1,31 @@
+{
+    "manifest_version": 3,
+    "name": "Mapeador de Assinaturas & Streamings",
+    "description": "O Mapeador de Assinaturas é a sua central para organizar todos os seus serviços de streaming e assinaturas em um só lugar.",
+    "version": "1.0.0",
+    "action": {
+        "default_popup": "src/popup/index.html",
+        "default_title": "Abrir Mapeador de Assinaturas & Streamings"
+    },
+    "options_page": "src/options/index.html",
+    "options_ui": {
+        "page": "src/options/index.html",
+        "open_in_tab": true
+    },
+    "background": {
+        "service_worker": "src/background/index.js",
+        "type": "module"
+    },
+    "permissions": [
+        "storage",
+        "alarms",
+        "notifications"
+    ],
+    "host_permissions": [],
+    "icons": {
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}

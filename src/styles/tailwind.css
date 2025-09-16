@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* seus utilitários com @apply continuam funcionando no v3 */
+:root {
+	color-scheme: light dark;
+}
+.mobile-container {
+	@apply mx-auto w-full max-w-sm;
+}
+.card {
+	@apply rounded-2xl border border-zinc-800/10 dark:border-zinc-700/40 bg-white dark:bg-zinc-900 shadow-sm;
+}
+.btn {
+	@apply inline-flex items-center justify-center rounded-2xl px-4 h-12 text-base font-medium bg-black text-white dark:bg-white dark:text-black active:scale-[.99];
+}
+.input {
+	@apply w-full h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-3 outline-none;
+}
+.label {
+	@apply text-xs text-zinc-500 dark:text-zinc-400 mb-1;
+}
+.popup-root {
+	@apply w-[360px] max-w-[100vw] p-4 space-y-3;
+}
+.section {
+	@apply card p-3;
+}
+.kpi {
+	@apply section flex items-center gap-3;
+}
+.kpi-title {
+	@apply text-xs text-zinc-500;
+}
+.kpi-value {
+	@apply text-2xl font-bold;
+}
+.list-title {
+	@apply px-2 py-1 text-xs text-zinc-500;
+}
+.list-ul {
+	@apply divide-y divide-zinc-100 dark:divide-zinc-800;
+}
+.row {
+	@apply p-3 flex items-center justify-between gap-3;
+}
+.cta {
+	@apply btn w-full;
+}
+.h1 {
+	@apply text-xl font-extrabold tracking-tight;
+}
+.link {
+	@apply text-sm text-blue-600 dark:text-blue-400 font-medium;
+}
+.icon-pill {
+	@apply size-9 rounded-full bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center;
+}
+
+/* Modal */
+.modal-backdrop {
+	@apply fixed inset-0 bg-black/50 backdrop-blur-sm flex items-end sm:items-center justify-center z-50;
+}
+.modal-card {
+	@apply w-full sm:w-[420px] bg-zinc-900 border border-zinc-700/50 rounded-2xl p-4 space-y-3;
+}
+.form-row {
+	@apply space-y-1;
+}
+.form-label {
+	@apply text-xs text-zinc-400;
+}
+.form-input {
+	@apply w-full h-11 rounded-xl bg-zinc-950 border border-zinc-800 px-3 outline-none;
+}
+.form-select {
+	@apply w-full h-11 rounded-xl bg-zinc-950 border border-zinc-800 px-3;
+}
+.btn-primary {
+	@apply inline-flex items-center justify-center h-11 px-4 rounded-2xl bg-white text-black font-medium;
+}
+.btn-secondary {
+	@apply inline-flex items-center justify-center h-11 px-4 rounded-2xl bg-zinc-800 text-white;
+}
+.badge {
+	@apply inline-flex items-center gap-1 text-xs px-2 h-6 rounded-full bg-zinc-800 text-zinc-200;
+}
